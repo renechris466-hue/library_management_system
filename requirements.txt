@@ -1,0 +1,11 @@
+streamlit
+sqlalchemy
+easyocr
+pillow
+pandas
+openpyxl
+torch
+torchvision
+pytesseract
+pillow
+``
